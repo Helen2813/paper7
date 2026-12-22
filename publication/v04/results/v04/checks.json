@@ -1,0 +1,12 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "3.1.2",
+  "n_records": 56988,
+  "paired_grid_points": 4097,
+  "root_check_mismatches": 0,
+  "donor_upper": 7,
+  "donor_absolute": 16,
+  "n_allocations": 70,
+  "max_error": 5.88418203051333e-15
+}

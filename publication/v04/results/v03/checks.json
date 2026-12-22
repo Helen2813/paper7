@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "3.1.2",
+  "seed": 764028,
+  "source_sha256": "1d340b52b0eac564f73fe892ab28560748a122a7d3d51e21aa3c13e8a667cb08",
+  "second_solver_profiles": 332,
+  "max_abs_difference": 1.6179575107093117e-16,
+  "V02_baseline_matched": true
+}

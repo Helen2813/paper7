@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+/data/*.gz
+/data/*.part
+/analysis_output/
+*.log
+/results/**/*.gz
+/results/*.zip
+/results/*_power.pdf
+/results/*_power.png
+/journal/graphical_abstract.pdf

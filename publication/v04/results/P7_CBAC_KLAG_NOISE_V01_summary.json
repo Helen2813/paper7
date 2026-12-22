@@ -1,0 +1,47 @@
+{
+  "important_scope": "Synthetic fixed-reference Gaussian demonstration; not empirical lag validation or RNA-seq noise calibration.",
+  "test_target": "Departure from amplitude-plus-intercept affine model, not uniquely delayed onset.",
+  "seed": 2026122207,
+  "reps_per_cell": 3000,
+  "number_power_cells": 144,
+  "num_shapes": 6,
+  "time_grid_h": [
+    0.0,
+    3.0,
+    6.0,
+    9.0,
+    12.0,
+    18.0,
+    24.0,
+    36.0,
+    48.0,
+    96.0
+  ],
+  "taus_h": [
+    3.0,
+    6.0,
+    12.0,
+    24.0
+  ],
+  "assumed_noise_fracs": [
+    0.05,
+    0.15,
+    0.3
+  ],
+  "amplitudes": [
+    0.5,
+    1.0
+  ],
+  "alpha": 0.05,
+  "df": 8,
+  "critical_chi2": 15.50731305586545,
+  "max_abs_theory_MC_diff": 0.018605258697657057,
+  "median_FPR_clean_reference": 0.04933333333333333,
+  "max_FPR_clean_reference": 0.057666666666666665,
+  "median_FPR_noisy_ref_equal_sigma": 0.197,
+  "median_FPR_noisy_ref_half_sigma": 0.096,
+  "median_FPR_noisy_ref_clean": 0.0495,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}
